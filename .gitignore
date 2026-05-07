@@ -1,0 +1,20 @@
+# Outputs del reportaje — datos, no código
+research/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Playwright caches local (usuario decide reinstalar)
+ms-playwright/
